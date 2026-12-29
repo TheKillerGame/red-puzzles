@@ -128,12 +128,12 @@ for n, (t, when, d) in PAGES.items():
 
 # ---------- emails ----------
 E = ''
-for e in emails:
-    E += f'<article class="mail" id="{e["img"]}"><div class="about"><h2>{e["title"]}</h2><p class="dim">{e["date"]}</p>'
+for num, e in enumerate(emails, 1):
+    E += f'<article class="mail" id="{e["img"]}"><div class="about"><h2>{num}. {e["title"]}</h2><p class="dim">{e["date"]}</p>'
     if e.get('note'): E += f'<p>{e["note"]}</p>'
     if e.get('solution'): E += f'<details><summary>Show the solution</summary><p>{e["solution"]}</p><p><a href="{e["link"][0]}">{e["link"][1]}</a></p></details>'
     E += f'<p><a href="img/emails/{e["img"]}.webp">See the screenshot</a></p></div><blockquote>'+''.join(f'<p>{p}</p>' for p in e['body'])+'</blockquote></article>'
-page('emails.html', 'Emails sent by Red', intro('Emails sent by Red', 'Solving page 1 gives an email address, and Red sometimes writes back. These are the replies we have, with Red’s own spelling, colours and emphasis. Many have no date, so the order is partly a guess.')
+page('emails.html', 'Emails sent by Red', intro('Emails sent by Red', f'Solving page 1 gives an email address, and Red sometimes writes back. These are the {["zero","one","two","three","four","five","six","seven","eight","nine","ten"][len(emails)] if len(emails) < 11 else len(emails)} replies we have, numbered in the order the solvers listed them, with Red’s own spelling, colours and emphasis.')
      + E+'<div class="callout"><h2>Have one we don’t?</h2><p>Share it with the solvers, and cover your own address first. Please don’t spam Red: replies only seem to come for real progress.</p></div>', 'Every email reply from Red that the solvers have collected.', 'emails')
 
 # ---------- documents and write-ups ----------
