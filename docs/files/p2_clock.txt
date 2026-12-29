@@ -1,0 +1,6 @@
+# Page 2 clock. 12 position shows XI (so XI appears twice).
+# Letter ring, 42 letters, X and Y swapped (per doc):
+ABCDEFGHIJKLMNOPQRSTUVWYXZFGHIJKLMNOPQRSTU
+# ShadowUnknown measurements: centre px (823,873) on big copy; A at 257.2 deg; 7.065 deg/letter
+# Hands: short 61.6 deg -> X ; long 147.1 deg -> O   (other reading: hour U, minute I)
+# Hands have an arrow end and a dot end; hour hand slightly bent. Under clock: "Your Move" (YOUR bold)

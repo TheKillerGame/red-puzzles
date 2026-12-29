@@ -1,0 +1,8 @@
+# Checked 2026-12-23 against p4_IMG_4818.jpg: all 67 positions correct. Boxes are cover-ups over (probably) one glyph each.
+# Page 4 glyph cipher, transcribed (not exact 1:1). 2 spaces = adjacent glyphs, 4 spaces = visible gap.
+# 67 glyphs: 9 crosshair circles, 9 black boxes (▮), 49 letter-glyphs
+ↄ  □  ▮  ⧓    ◷    ⊗    ᴗ  ᴥ  Ā  ▮  ◭  ↥  ◬  ➤  □  △  ▮  ⊡  ⧓
+◬  □  ↥  ↄ  ⊡  ▽    ↄ  Ā    ◕    ▮  Ⲙ  ⊡  ⧓    ◓    ◭  ↄ  ꟼ  Ā  ▮  ◮  Ⱥ  ↄ
+⊕    ▮  ◩  ◨  ◬  ▮    ◔    ◑    ∠  ◬  ▮  ↔    ◓    ↔  ▮  △  ꟼ    ◐
+◨  ⧓  ▽  ↥  ↔  ➤  □  ⧓
+# Crosshair bits (quadrant 1 start, clockwise, shaded=1), in order: 0111 0101 1110 1001 0000 1000 1100 1001 0011

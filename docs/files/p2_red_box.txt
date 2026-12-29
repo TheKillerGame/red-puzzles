@@ -1,0 +1,9 @@
+# Page 2 RED BOX — bold=1, plain=0. Rows 1-4 have 11 cells, rows 5-6 have 9 ('-' = empty edge cell)
+# Bold positions (1-based, reading order): 3 4 25 31 50 55 61 62
+# Rows 2&3 overlap, rows 4&5 overlap in the image. Hidden text under it: "are you smart enough?"
+0 0 1 1 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 1 0 0
+0 0 0 0 0 0 0 0 0 0 0
+- 0 0 0 0 0 1 0 0 0 -
+- 0 1 0 0 0 0 0 1 1 -

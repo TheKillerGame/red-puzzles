@@ -1,0 +1,24 @@
+# Page 4 facts (from the doc; verify against images/from-doc/p4_full-page.png)
+Top: Michelangelo-style "Creation of Adam" hands, image inverted/mirrored
+Glyph cipher: see p4_glyphs.txt
+Text near portrait: "see, thats clever." / "sincerly, yours"   (SINCERLY typo)
+Portrait: Montesquieu (separation of powers)
+Literary excerpts: William Blake "The Tyger" (SYMETRY typo?) and Dostoevsky "Crime and Punishment"
+
+# Shapes puzzle text
+lets be square, were all independent.
+until someone makes us come together.
+follow the flow of your mind.
+Bottom: Step 4 prism inside the R.E.D. smile, "it would blow, your, mind." + two 4-part circles
+
+# Shades (hex, team name, symbols in flow order)
+#dd463f Howling Fool      ★
+#e44228 Coral Reef        ★ ■ ■ ■
+#ed675f Foxy              ★ ●
+#f33622 Burningsss        ★ ▲ ▲ ⬢ ▲
+#b34244 Rescue it For Me  ★ ★
+#ac1e1a Freedoms Shawl    ● ●
+#cb7d79 Sweet Tapestry    ★     (same colour as the R.E.D. smile)
+#5c1207 Maroon            ⬢
+#ed8481 Salmon            ⬢
+# Totals: 7 stars, 3 triangles, 3 circles, 3 squares, 3 hexagons = 19 symbols

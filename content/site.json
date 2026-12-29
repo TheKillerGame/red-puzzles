@@ -1,0 +1,28 @@
+{
+ "discord": "",
+ "links": [
+  {"group":"The solvers","items":[
+   ["D33P.D0C.PUB","https://docs.google.com/document/d/1Hjv7UbbOTo8JzYb4hrq0BwszxMOYDuznh0R64Y7syHk","The team's master document. Start here if you are new."],
+   ["Page 4, the comma pattern","https://docs.google.com/document/d/1xKDKOTXLcwAyQgEhRFT2E8lKBpEiuhkDdfgPTKeUO1g","A second solver document, all about page 4."]]},
+  {"group":"Red's accounts","items":[
+   ["TikTok: @john.229175","https://www.tiktok.com/@john.229175","Posted pages 1, 2 and 3. Page 4 never appeared here."],
+   ["Reddit: u/Jerohnd","https://www.reddit.com/user/Jerohnd/","Posted page 1, then commented “9/5/26”, the day page 2 came out."],
+   ["Reddit: u/friendjnrd11219","https://www.reddit.com/user/friendjnrd11219/","Posted page 2 with clues, then commented “9/23”, the day page 3 came out."],
+   ["The scrambled-title post","https://www.reddit.com/user/friendjnrd11219/comments/1wfj2bx/boiopteihoettkrecelwceeunuryvlouviyhyetlrsylr/","A Reddit post by u/friendjnrd11219. The text reads “step two, 9/23/26, and :-)”."]]},
+  {"group":"Reference","items":[
+   ["Montesquieu at the University of Kent","https://www.kent.ac.uk/ewto/projects/anthology/montesquieu.html","Matches the portrait on page 4."],
+   ["Montesquieu portrait on Medium","https://medium.com/@arcidiacol/followers","Another match for the same portrait."]]}
+ ],
+ "timeline": [
+  ["29 August 2026","Page 1 is posted","“Want to meet red? then” goes up on TikTok and on Reddit.","page-1.html"],
+  ["5 September 2026","Page 2 is posted on TikTok","The same day, u/Jerohnd comments “9/5/26” under page 1 on Reddit.","page-2.html"],
+  ["12 September 2026","Page 2 reaches Reddit","A second account, u/friendjnrd11219, posts it with clues.","page-2.html"],
+  ["23 September 2026","Page 3 is posted on TikTok","It is titled “Happy Anniversary”. The Mentalist, the show Red John comes from, premiered on 23 September 2008.","page-3.html"],
+  ["27 September 2026","Red answers a solver","The first email reply we can date: find someone who is smart enough.","emails.html#join-us"],
+  ["3 October 2026","Two more replies","“Take everything literally as well as figuratively.”","emails.html#literally"],
+  ["November 2026","Page 4 appears","Released shortly before 27 November, and never posted on TikTok.","page-4.html"],
+  ["Early December 2026","“we can hear equations and feel art”","Red replies in two colours, like two people talking.","emails.html#equations"],
+  ["15 December 2026","The rings on page 3 make sense","The 89 numbers turn out to be eight full shuffles of 1 to 10, plus one that is missing its 9.","findings/2026-12-15_step4-alignment.html"],
+  ["23 December 2026","The “Re: Hi” cipher is solved","The key is MONEY, and the message is from Blake's The Tyger.","emails.html#money"]
+ ]
+}

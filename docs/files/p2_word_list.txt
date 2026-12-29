@@ -1,0 +1,14 @@
+# Page 2 "Claims of Misdeed" word list, in order. Bold letters (as doc gives them): M O E R R C I I L W T
+Malicious
+Miserable
+Terrible
+Horrible
+Disgusting
+Malicious
+Egomaniac
+Evil
+Anger
+Wrath
+Loathe
+
+# Bold positions (checked 2026-12-23): Malicious 1,7; Terrible 2,3,4; Malicious(6th) 5,6; Evil 3,4; Wrath 1; Loathe 4

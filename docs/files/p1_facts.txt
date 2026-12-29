@@ -1,0 +1,7 @@
+# Page 1 solved facts
+Title: "Want to meet red? then"  (bold: Want, meet, then; "red" and "?" are normal weight on the image, checked 2026-12-27, the older doc copy said bold; red in #a62120)
+Scramble bold letters: U K H I Y E  -> UKHIYE (Zulu "key")
+Vigenere key UKHIYE -> "Can you read this?" ; key ZULU -> "Can you read this?" + JohnDerek94@proton.me
+Lines & dots: 8 red dots, 9 intersections -> H I ; "-2+2"
+Hidden (levels): Red John smiley, social handle, black box "I am malicious because I am magnificent"
+Poem: William Blake, "A Poison Tree" (1794, Songs of Experience; draft title "Christian Forbearance")
